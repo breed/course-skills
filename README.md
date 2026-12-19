@@ -71,6 +71,7 @@ Start Claude Code in the course's directory for the term and ask for a postmorte
    - Timeline
    - Supporting information: how things were measured, the concept map, sources, what
      was not examined, and what is still to add
+   - A closing line that links back to this skill
 
 4. **Hand off.** It tells you what the records added, where they disagree with your
    account, and the questions only you can answer.

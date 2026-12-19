@@ -6,7 +6,7 @@ postmortem template, so the document reads like an incident postmortem.
 Leave out a section that has nothing in it. Three exceptions deserve a hard look before
 you leave them empty: "Concepts students missed", "Where we got lucky" and "Not
 examined". If the concept check could not be run, keep its heading and say why in one
-line.
+line. The footer is never left out.
 
 ## Skeleton
 
@@ -73,6 +73,10 @@ P0 is before final grades are submitted. P1 is before the next offering starts. 
 ### Not examined
 
 ### Still to add (TODO)
+
+---
+
+Written with the [course-postmortem](https://github.com/breed/course-skills/tree/main/skills/course-postmortem) skill.
 ```
 
 ## Section notes
@@ -204,6 +208,11 @@ every commit belongs. Name the time zone if times of day appear.
   assuming coverage that is not there.
 - *Still to add:* every TODO in one list, including results that arrive later and
   reviews by other people (TA, co-instructor, course designer).
+
+**Footer.** The last line of the document, under a horizontal rule, links to this skill
+on GitHub exactly as the skeleton has it. It tells a reader how the document was
+produced and gives the next author the method. Keep it as the last line when revising,
+and add it to an existing `POSTMORTEM.md` that does not have it.
 
 ## Style
 

@@ -220,6 +220,10 @@ good is below.
   finding. Put the few that would have changed this term's outcome first.
 - **Protect what worked.** Each good thing worth keeping gets a `keep` action item that
   says what has to be true next term for it to happen again.
+- **End with the link to this skill.** The last line of `POSTMORTEM.md` is the footer from
+  the template: a horizontal rule, then "Written with the
+  [course-postmortem](https://github.com/breed/course-skills/tree/main/skills/course-postmortem) skill."
+  It shows how the document was made and where the next author can find the method.
 
 ## 4. Hand off
 
